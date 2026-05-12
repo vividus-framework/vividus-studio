@@ -276,7 +276,7 @@
     },
     "dependencies": {
         "glob": "^13.0.6",
-        "jdk-utils": "^0.6.0",
+        "jdk-utils": "^0.7.0",
         "vscode-languageclient": "^9.0.1"
     }
 }
